@@ -23,7 +23,8 @@ The following past and present Barocas lab members have contributed to this code
  - (2) Department of Mechanical Engineering, University of Minnesota Twin-Cities
 
  
-## * Corresponding Author Information
+## Corresponding Author Information
+Victor Barocas
 7-105 Nils Hasselmo Hall
 312 Church St SE
 Minneapolis, MN 55455 \
