@@ -1,0 +1,3 @@
+For more information on our lab, please visit our [webpage](https://sites.google.com/a/umn.edu/barocas/home), follow us on [twitter](https://twitter.com/BarocasLab), or like us on [Facebook](https://www.facebook.com/barocaslabgroup/). 
+
+![](https://7d70a168-a-551982af-s-sites.googlegroups.com/a/umn.edu/barocas/home/DSC_7636.jpg?attachauth=ANoY7cr3OxJ8067lEmQwyBZ1KU_23B2qAXCTQ8NRycsIUOzcLBmkdRlPVd4KU84efghbKNo4-MgsBAo00SZpzxR_3OtFzaVApFOm23WxoOzBTa9QHYTHQz70migKblpDRIqEAXtU3JIbzteRN965qs5pRvJ9i4XjS7zQPrwgGlUTlnuHALjm5jTRMEMWDk_jHfN3S6z4Ghtq-JANn9Qz1_L6oomuX9QJ8g%3D%3D&attredirects=0)
