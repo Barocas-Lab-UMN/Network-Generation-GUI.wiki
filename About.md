@@ -14,8 +14,8 @@ Tags:
   - Delaunay
 
 # Authors
+
 The following past and present Barocas lab members have contributed to this code: 
-- 
 
 
 ## Affiliations:
