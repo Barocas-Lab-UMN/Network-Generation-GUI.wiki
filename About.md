@@ -25,10 +25,13 @@ The following past and present Barocas lab members have contributed to this code
  
 ## Corresponding Author Information
 Victor Barocas
+
+baroc001@umn.edu
+
 7-105 Nils Hasselmo Hall
 312 Church St SE
-Minneapolis, MN 55455 \
-baroc001@umn.edu
+Minneapolis, MN 55455 
+
 
 # Citing
 
