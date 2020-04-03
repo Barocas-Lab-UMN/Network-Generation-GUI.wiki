@@ -7,24 +7,33 @@
 All network generation codes are written in Matlab. Ensure that Matlab is installed on your machine, and that all files in the repository are downloaded before proceeding.
 
 # Running the GUI App
-To run the network generation gui, simply double-click on make_nets_GUI.mlapp, or type make_nets_GUI into the Matlab command window. The following GUI should appear:
+To run the network generation gui, make sure the network generation files are on your Matlab working path. Then, simply double-click on make_nets_GUI.mlapp, or type make_nets_GUI into the Matlab command window. The following GUI should appear:
 ![](https://user-images.githubusercontent.com/26487423/78322858-85feb480-7535-11ea-869c-3ad756a9f35d.PNG)
 For more information on the GUI options, consult the section below. 
 
 # GUI Options
 ## Basic Info Tab
 ### Save Directory
+Choose where to save the generated network files. If left blank, network files will be saved in the working directory. If you would like the files saved elsewhere, press browse to navigate to and select the folder of your choice:  
+
 ### Network Type
+The network type dropdown menu currently allows for two options: Delaunay and Voronoi networks. For more information on these types of networks, see the [How it Works](https://github.com/Barocas-Lab-UMN/Network-Generation-GUI/wiki/How-It-Works) page.
 
 ### Network File Name
+Choose which prefix you would like for the generated network files. This name will be appended with the network number. If you would like your networks to be named "my_network1", "my_network2", etc., type the string _my_network_ in the field. 
 
 ### Number of Networks
+Input the total number of networks that you would like to generate in this field. This must be an integer (what do you want half a network for?). If left blank, the default is 1 network. 
+_**Note: This code does not currently support creating a range of network types, alignments, etc. at once. If you would like to make x number of networks with varying type/alignment/rotation/volume fractions, you must do so individually at this time.**_
 
 ### Volume Fraction
+Type the volume fraction **as a decimal** into this field. If left blank, the default value is 0.04. 
 
 ### RVE Side Length
+Input the dimension of your RVE into this field, in &mu;m. The default value if left blank is 20 &mu;m. _**Note: At this time, the code does not currently support non-cube shaped RVEs.**_ 
 
 ### Fiber Radius
+Type the fiber radius value you want for your networks in this field. Dimensions are in nm. The default value for this field if left blank is 100 nm. 
 
 ## Network Alignment Tab
 
