@@ -17,19 +17,29 @@ For more information on the GUI options, consult the section below.
 Choose where to save the generated network files. If left blank, network files will be saved in the working directory. If you would like the files saved elsewhere, press browse to navigate to and select the folder of your choice:  
 
 ### Network Type
+![](https://user-images.githubusercontent.com/26487423/78325832-6fa92680-753e-11ea-9a38-4ddf62b501ca.gif)
+
 The network type dropdown menu currently allows for two options: Delaunay and Voronoi networks. For more information on these types of networks, see the [How it Works](https://github.com/Barocas-Lab-UMN/Network-Generation-GUI/wiki/How-It-Works) page.
 
 ### Network File Name
+
+
 Choose which prefix you would like for the generated network files. This name will be appended with the network number. If you would like your networks to be named "my_network1", "my_network2", etc., type the string _my_network_ in the field. 
 
 ### Number of Networks
+![](https://user-images.githubusercontent.com/26487423/78325833-6fa92680-753e-11ea-869b-729cce4ec930.gif)
+
 Input the total number of networks that you would like to generate in this field. This must be an integer (what do you want half a network for?). If left blank, the default is 1 network. 
 _**Note: This code does not currently support creating a range of network types, alignments, etc. at once. If you would like to make x number of networks with varying type/alignment/rotation/volume fractions, you must do so individually at this time.**_
 
 ### Volume Fraction
+![](https://user-images.githubusercontent.com/26487423/78325836-7041bd00-753e-11ea-8578-7fdee81e372a.gif)
+
 Type the volume fraction **as a decimal** into this field. If left blank, the default value is 0.04. 
 
 ### RVE Side Length
+![](https://user-images.githubusercontent.com/26487423/78325835-7041bd00-753e-11ea-875c-400aec604cd3.gif)
+
 Input the dimension of your RVE into this field, in &mu;m. The default value if left blank is 20 &mu;m. _**Note: At this time, the code does not currently support non-cube shaped RVEs.**_ 
 
 ### Fiber Radius
