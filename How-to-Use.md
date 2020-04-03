@@ -51,7 +51,7 @@ Type the fiber radius value you want for your networks in this field. Dimensions
 ## Network Rotation Tab
 
 # What if I don't want to use a GUI?
-Instead of using make_nets_GUI, simply call on the function create_volfract.m. You will need to pass variables for:
+Instead of using make_nets_GUI, simply call on the function create_volfract.m. You will need to pass values for the following variables (in this order):
 * net_name (network file name) 
 * net_type (network type)
 * num_nets (number of networks to make)
