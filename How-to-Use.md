@@ -2,6 +2,7 @@
 1. [System Requirements](#system-requirements)
 2. [Running the GUI App](#running-the-GUI-app)
 3. [GUI Options](#GUI-options)
+4. [What if I don't want to use a GUI?](#what-if-i-dont-want-to-use-a-gui)
 
 # System Requirements
 All network generation codes are written in Matlab. Ensure that Matlab is installed on your machine, and that all files in the repository are downloaded before proceeding.
@@ -48,3 +49,18 @@ Type the fiber radius value you want for your networks in this field. Dimensions
 ## Network Alignment Tab
 
 ## Network Rotation Tab
+
+# What if I don't want to use a GUI?
+Instead of using make_nets_GUI, simply call on the function create_volfract.m. You will need to pass variables for:
+* net_name (network file name) 
+* net_type (network type)
+* num_nets (number of networks to make)
+* rve_len (RVE side length) 
+* target_vol_fract (network volume fraction)
+* align_dir (direction of alignment)
+* net_align (degree of network alignment) 
+* net_rot (network rotation angle)
+* rot_axis (axis of network rotation) 
+* save_path (save directory full path)
+* fiber_rad (fiber radius)
+All of these variables must be passed to the function or it will not work properly. For isotropic and/or unrotated cases, pass any axis (X, Y, Z) for align_dir and rot_axis, as these will not be used.
