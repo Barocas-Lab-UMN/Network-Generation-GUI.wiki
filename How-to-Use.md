@@ -44,6 +44,8 @@ Type the volume fraction **as a decimal** into this field. If left blank, the de
 Input the dimension of your RVE into this field, in &mu;m. The default value if left blank is 20 &mu;m. _**Note: At this time, the code does not currently support non-cube shaped RVEs.**_ 
 
 ### Fiber Radius
+![](https://user-images.githubusercontent.com/26487423/78571795-41507300-77ec-11ea-8b78-aff444560631.gif)
+
 Type the fiber radius value you want for your networks in this field. Dimensions are in nm. The default value for this field if left blank is 100 nm. 
 
 ## Network Alignment Tab
