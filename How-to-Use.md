@@ -15,6 +15,8 @@ For more information on the GUI options, consult the section below.
 # GUI Options
 ## Basic Info Tab
 ### Save Directory
+![](https://user-images.githubusercontent.com/26487423/78572289-e66b4b80-77ec-11ea-9dee-da0b4fcb4805.gif)
+
 Choose where to save the generated network files. If left blank, network files will be saved in the working directory. If you would like the files saved elsewhere, press browse to navigate to and select the folder of your choice:  
 
 ### Network Type
