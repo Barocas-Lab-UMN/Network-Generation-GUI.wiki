@@ -52,7 +52,20 @@ Type the fiber radius value you want for your networks in this field. Dimensions
 
 ## Network Alignment Tab
 
+### Direction of Alignment
+![](https://user-images.githubusercontent.com/26487423/78579054-005d5c00-77f6-11ea-86f4-56589a78a324.gif)
+
+### Network Alignment
+![](https://user-images.githubusercontent.com/26487423/78579057-00f5f280-77f6-11ea-9517-7a73c2e0087b.gif)
+
+
 ## Network Rotation Tab
+
+### Axis of Rotation
+![](https://user-images.githubusercontent.com/26487423/78579052-005d5c00-77f6-11ea-8c4e-cea4d9bcd597.gif)
+
+### Network Rotation
+![](user-images.githubusercontent.com/26487423/78579051-ffc4c580-77f5-11ea-8ae2-1062fb436652.gif)
 
 # What if I don't want to use a GUI?
 Instead of using make_nets_GUI, simply call on the function create_volfract.m. You will need to pass values for the following variables (in this order):
