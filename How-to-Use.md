@@ -69,15 +69,19 @@ Type the fiber radius value you want for your networks in this field. Dimensions
 
 # What if I don't want to use a GUI?
 Instead of using make_nets_GUI, simply call on the function create_volfract.m. You will need to pass values for the following variables (in this order):
-* net_name (network file name) 
-* net_type (network type)
-* num_nets (number of networks to make)
-* rve_len (RVE side length) 
-* target_vol_fract (network volume fraction)
-* align_dir (direction of alignment)
-* net_align (degree of network alignment) 
-* net_rot (network rotation angle)
-* rot_axis (axis of network rotation) 
-* save_path (save directory full path)
-* fiber_rad (fiber radius)
-All of these variables must be passed to the function or it will not work properly. For isotropic and/or unrotated cases, pass any axis (X, Y, Z) for align_dir and rot_axis, as these will not be used.
+* net_name (network file name- you choose the string) 
+* net_type (network type- 'Delaunay' or 'Voronoi' only)
+* num_nets (number of networks to make- integer)
+* rve_len (RVE side length in &mu;m- double) 
+* target_vol_fract (network volume fraction- double)
+* align_dir (direction of alignment- 'X', 'Y', or 'Z' only)
+* net_align (degree of network alignment- double value between 0.33 and 0.85 only) 
+* net_rot (network rotation angle in degrees- double value between 0 and 90)
+* rot_axis (axis of network rotation- 'X', 'Y', or 'Z' only) 
+* save_path (save directory- string with full path)
+* fiber_rad (fiber radius in nm- double)
+* write_convert (flag for whether or not you want a text file with the convert value written; 1 for yes and 0 for no)
+* save_image (flag for whether or not you want an isometric image of each network saved; 1 for yes and 0 for no)
+* netfile_type (network file type for saving output)
+* net_stats (flag for whether or not you want network statistics calculated after generation is done; 1 for yes and 0 for no)
+All of these variables must be passed to the function or it will not work properly. For isotropic and/or unrotated cases, set net_align and net_rot to 0, and pass any axis (X, Y, Z) for align_dir and rot_axis, as these will not be used.
