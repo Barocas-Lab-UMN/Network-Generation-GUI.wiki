@@ -80,8 +80,8 @@ Instead of using make_nets_GUI, simply call on the function create_volfract.m. Y
 * rot_axis (axis of network rotation- 'X', 'Y', or 'Z' only) 
 * save_path (save directory- string with full path)
 * fiber_rad (fiber radius in nm- double)
-* write_convert (flag for whether or not you want a text file with the convert value written; 1 for yes and 0 for no)
-* save_image (flag for whether or not you want an isometric image of each network saved; 1 for yes and 0 for no)
+* write_convert (flag for whether or not you want a text file with the convert value written; 1 for yes and empty brackets [] for no)
+* save_image (flag for whether or not you want an isometric image of each network saved; 1 for yes and empty brackets [] for no)
 * netfile_type (network file type for saving output; 'Text File' or .mat File' only)
-* net_stats (flag for whether or not you want network statistics calculated after generation is done; 1 for yes and 0 for no)
+* net_stats (flag for whether or not you want network statistics calculated after generation is done; 1 for yes and empty brackets [] for no)
 All of these variables must be passed to the function or it will not work properly. For isotropic and/or unrotated cases, set net_align and net_rot to 0, and pass any axis (X, Y, Z) for align_dir and rot_axis, as these will not be used.
