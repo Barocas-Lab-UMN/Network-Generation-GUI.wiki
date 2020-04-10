@@ -9,61 +9,61 @@ All network generation codes are written in Matlab. Ensure that Matlab is instal
 
 # Running the GUI App
 To run the network generation gui, make sure the network generation files are on your Matlab working path. Then, simply double-click on make_nets_GUI.mlapp, or type make_nets_GUI into the Matlab command window. The following GUI should appear:
-![](https://user-images.githubusercontent.com/26487423/78957840-109e6100-7aac-11ea-9dee-af4452bea660.PNG)
+<img src="https://user-images.githubusercontent.com/26487423/78957840-109e6100-7aac-11ea-9dee-af4452bea660.PNG" width="700">
+
 For more information on the GUI options, consult the section below. 
 
 # GUI Options
 ## Basic Info Tab
 
 ### Network Type
-![](https://user-images.githubusercontent.com/26487423/78325832-6fa92680-753e-11ea-9a38-4ddf62b501ca.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78325832-6fa92680-753e-11ea-9a38-4ddf62b501ca.gif" width="400">
 
 The network type dropdown menu currently allows for two options: Delaunay and Voronoi networks. For more information on these types of networks, see the [How it Works](https://github.com/Barocas-Lab-UMN/Network-Generation-GUI/wiki/How-It-Works) page.
 
 ### Number of Networks
-![](https://user-images.githubusercontent.com/26487423/78325833-6fa92680-753e-11ea-869b-729cce4ec930.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78325833-6fa92680-753e-11ea-869b-729cce4ec930.gif" width="400">
 
 Input the total number of networks that you would like to generate in this field. This must be an integer (what do you want half a network for?). If left blank, the default is 1 network. 
 _**Note: This code does not currently support creating a range of network types, alignments, etc. at once. If you would like to make x number of networks with varying type/alignment/rotation/volume fractions, you must do so individually at this time.**_
 
 ### Volume Fraction
-![](https://user-images.githubusercontent.com/26487423/78325836-7041bd00-753e-11ea-8578-7fdee81e372a.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78325836-7041bd00-753e-11ea-8578-7fdee81e372a.gif" width="400">
 
 Type the volume fraction **as a decimal** into this field. If left blank, the default value is 0.04. 
 
 ### RVE Side Length
-![](https://user-images.githubusercontent.com/26487423/78325835-7041bd00-753e-11ea-875c-400aec604cd3.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78325835-7041bd00-753e-11ea-875c-400aec604cd3.gif" width="400">
 
 Input the dimension of your RVE into this field, in &mu;m. The default value if left blank is 20 &mu;m. _**Note: At this time, the code does not currently support non-cube shaped RVEs.**_ 
 
 ### Fiber Radius
-![](https://user-images.githubusercontent.com/26487423/78571795-41507300-77ec-11ea-8b78-aff444560631.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78571795-41507300-77ec-11ea-8b78-aff444560631.gif" width="400">
 
 Type the fiber radius value you want for your networks in this field. Dimensions are in nm. The default value for this field if left blank is 100 nm. 
 
 ## Network Alignment Tab
-![](https://user-images.githubusercontent.com/26487423/78957843-1136f780-7aac-11ea-9173-e68d0026a799.PNG)
+<img src="https://user-images.githubusercontent.com/26487423/78957843-1136f780-7aac-11ea-9173-e68d0026a799.PNG" width="700">
 
 ### Direction of Alignment
-![](https://user-images.githubusercontent.com/26487423/78579054-005d5c00-77f6-11ea-86f4-56589a78a324.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78579054-005d5c00-77f6-11ea-86f4-56589a78a324.gif" width="400">
 
 ### Network Alignment
-![](https://user-images.githubusercontent.com/26487423/78579057-00f5f280-77f6-11ea-9517-7a73c2e0087b.gif)
-
+<img src="https://user-images.githubusercontent.com/26487423/78579057-00f5f280-77f6-11ea-9517-7a73c2e0087b.gif" width="700">
 
 ## Network Rotation Tab
 
 ### Axis of Rotation
-![](https://user-images.githubusercontent.com/26487423/78579052-005d5c00-77f6-11ea-8c4e-cea4d9bcd597.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78579052-005d5c00-77f6-11ea-8c4e-cea4d9bcd597.gif" width="400">
 
 ### Network Rotation
-![](user-images.githubusercontent.com/26487423/78579051-ffc4c580-77f5-11ea-8ae2-1062fb436652.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78579051-ffc4c580-77f5-11ea-8ae2-1062fb436652.gif" width="700">
 
 ## Output Options Tab
-![](https://user-images.githubusercontent.com/26487423/78957841-1136f780-7aac-11ea-850b-9572184a0be0.PNG)
+<img src="https://user-images.githubusercontent.com/26487423/78957841-1136f780-7aac-11ea-850b-9572184a0be0.PNG" width="700">
 
 ### Save Directory
-![](https://user-images.githubusercontent.com/26487423/78572289-e66b4b80-77ec-11ea-9dee-da0b4fcb4805.gif)
+<img src="https://user-images.githubusercontent.com/26487423/78572289-e66b4b80-77ec-11ea-9dee-da0b4fcb4805.gif" width="700">
 
 Choose where to save the generated network files. If left blank, network files will be saved in the working directory. If you would like the files saved elsewhere, press browse to navigate to and select the folder of your choice:  
 
