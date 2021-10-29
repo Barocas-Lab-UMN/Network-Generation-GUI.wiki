@@ -25,7 +25,7 @@ The network type dropdown menu currently allows for two options: Delaunay and Vo
 <img src="https://user-images.githubusercontent.com/26487423/78325833-6fa92680-753e-11ea-869b-729cce4ec930.gif" width="400">
 
 Input the total number of networks that you would like to generate in this field. This must be an integer (what do you want half a network for?). If left blank, the default is 1 network. 
-_**Note: This code does not currently support creating a range of network types, alignments, etc. at once. If you would like to make x number of networks with varying type/alignment/rotation/volume fractions, you must do so individually at this time.**_
+_**Note: This code does not currently support creating a range of network types, alignments, etc. at once. If you would like to make x number of networks with varying type/alignment/rotation/volume fractions, you must do so individually or through looping in an input script (not the GUI) at this time.**_
 
 ### Volume Fraction
 <img src="https://user-images.githubusercontent.com/26487423/78325836-7041bd00-753e-11ea-8578-7fdee81e372a.gif" width="400">
