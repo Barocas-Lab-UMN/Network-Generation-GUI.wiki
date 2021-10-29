@@ -27,5 +27,8 @@ Delaunay networks are generated from the seed point cloud using Matlab's built-i
 # Network Rotation
 
 # Network Volume Fraction
+![f1]
 
 # Seed Point Generation and its Relationship to Network Architecture
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\Phi=\frac{lA_f}{x^2}
